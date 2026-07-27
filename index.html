@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GLASSTECH | Future of Glass Design</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#7c3aed",
+                    "inverse-primary": "#732ee4",
+                    "surface-container-highest": "#2d3449",
+                    "on-primary-fixed": "#25005a",
+                    "surface-container-high": "#222a3d",
+                    "primary": "#d2bbff",
+                    "surface-container": "#171f33",
+                    "on-primary-container": "#ede0ff",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed": "#00174b",
+                    "outline": "#958da1",
+                    "on-background": "#dae2fd",
+                    "surface-tint": "#d2bbff",
+                    "on-secondary": "#650031",
+                    "inverse-on-surface": "#283044",
+                    "on-secondary-container": "#ffd0dc",
+                    "on-error": "#690005",
+                    "surface-dim": "#0b1326",
+                    "background": "#0b1326",
+                    "tertiary-container": "#185ce4",
+                    "inverse-surface": "#dae2fd",
+                    "on-tertiary-fixed-variant": "#003ea8",
+                    "tertiary-fixed": "#dbe1ff",
+                    "on-surface-variant": "#ccc3d8",
+                    "primary-fixed-dim": "#d2bbff",
+                    "secondary-container": "#be0062",
+                    "on-primary": "#3f008e",
+                    "error": "#ffb4ab",
+                    "error-container": "#93000a",
+                    "on-secondary-fixed": "#3f001c",
+                    "surface-container-lowest": "#060e20",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "surface-container-low": "#131b2e",
+                    "secondary-fixed-dim": "#ffb1c7",
+                    "on-surface": "#dae2fd",
+                    "primary-fixed": "#eaddff",
+                    "surface-bright": "#31394d",
+                    "on-tertiary-container": "#e0e5ff",
+                    "secondary": "#ffb1c7",
+                    "surface-variant": "#2d3449",
+                    "on-secondary-fixed-variant": "#8e0048",
+                    "tertiary": "#b4c5ff",
+                    "outline-variant": "#4a4455",
+                    "on-tertiary": "#002a78",
+                    "tertiary-fixed-dim": "#b4c5ff",
+                    "surface": "#0b1326",
+                    "secondary-fixed": "#ffd9e2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "base": "8px",
+                    "container-padding-mobile": "20px",
+                    "stack-md": "16px",
+                    "container-padding-desktop": "80px",
+                    "stack-sm": "8px",
+                    "stack-lg": "32px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Montserrat"],
+                    "headline-xl": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "label-md": ["Inter"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-md": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0b1326;
+            color: #dae2fd;
+            overflow-x: hidden;
+        }
+        .glass-mesh {
+            background: radial-gradient(at 0% 0%, rgba(124, 58, 237, 0.4) 0, transparent 50%),
+                        radial-gradient(at 100% 100%, rgba(18, 92, 228, 0.4) 0, transparent 50%),
+                        radial-gradient(at 50% 50%, rgba(255, 177, 199, 0.1) 0, transparent 50%);
+        }
+        .glass-card {
+            backdrop-filter: blur(24px);
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glow-button {
+            box-shadow: 0 0 20px rgba(124, 58, 237, 0.4);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full flex justify-between items-center px-container-padding-desktop h-20 z-50 bg-white/5 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_0_rgba(0,0,0,0.3)]">
+<div class="font-headline-md text-headline-md font-bold text-on-surface tracking-tight">GLASSTECH</div>
+<div class="hidden md:flex gap-stack-lg items-center">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Platform</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Features</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Solutions</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Company</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-bold active:scale-95 transition-transform hover:bg-white/10 hover:backdrop-blur-lg transition-all duration-300">
+            Get Started
+        </button>
+</nav>
+<main class="flex-grow pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center justify-center px-container-padding-mobile md:px-container-padding-desktop overflow-hidden glass-mesh">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full opacity-40 mix-blend-overlay" data-alt="A cinematic 3D abstract background featuring floating glass shards and crystalline structures suspended in a dark violet and deep blue cosmic void. Soft volumetric lighting catches the sharp edges of the glass, creating brilliant refraction and prismatic highlights. The mood is futuristic and high-tech, with a sense of infinite depth and weightless elegance."></div>
+</div>
+<div class="glass-card relative z-10 max-w-4xl p-stack-lg md:p-[64px] rounded-xl text-center space-y-stack-lg border-white/20 backdrop-blur-xl">
+<h1 class="font-headline-xl text-headline-xl text-on-surface">Future of Glass Design</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Experience the next evolution of digital interfaces. We combine transparency, depth, and tactile feedback to create experiences that feel tangible yet ethereal.
+                </p>
+<div class="flex flex-col sm:flex-row gap-stack-md justify-center items-center">
+<button class="glow-button bg-primary-container text-on-primary-container px-8 py-4 rounded-full font-bold text-lg active:scale-95 transition-transform">
+                        Explore Interface
+                    </button>
+<button class="glass-card px-8 py-4 rounded-full font-bold text-lg text-on-surface hover:bg-white/10 transition-all border-white/20 backdrop-blur-xl">
+                        Watch Showcase
+                    </button>
+</div>
+</div>
+</section>
+<!-- Features Section -->
+<section class="py-stack-lg px-container-padding-mobile md:px-container-padding-desktop space-y-stack-lg mt-24">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Architectural Clarity</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Precision engineered components for the modern web.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg">
+<!-- Feature 1 -->
+<div class="glass-card p-stack-lg rounded-xl flex flex-col items-start gap-stack-md group hover:bg-white/10 transition-all duration-500 border-white/20 backdrop-blur-xl">
+<div class="p-3 rounded-lg bg-primary-container/20 text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="layers">layers</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Multi-layered Depth</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Sophisticated spatial hierarchies achieved through backdrop blurs and intentional tonal stacking.</p>
+</div>
+<!-- Feature 2 -->
+<div class="glass-card p-stack-lg rounded-xl flex flex-col items-start gap-stack-md group hover:bg-white/10 transition-all duration-500 border-white/20 backdrop-blur-xl">
+<div class="p-3 rounded-lg bg-tertiary-container/20 text-tertiary">
+<span class="material-symbols-outlined text-3xl" data-icon="blur_on">blur_on</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Dynamic Refraction</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Real-time light calculations that react to background movement and component transitions.</p>
+</div>
+<!-- Feature 3 -->
+<div class="glass-card p-stack-lg rounded-xl flex flex-col items-start gap-stack-md group hover:bg-white/10 transition-all duration-500 border-white/20 backdrop-blur-xl">
+<div class="p-3 rounded-lg bg-secondary-container/20 text-secondary">
+<span class="material-symbols-outlined text-3xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Neural Polish</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">AI-driven aesthetic adjustments that optimize contrast and readability across any backdrop.</p>
+</div>
+</div>
+</section>
+<!-- CTA / Signup Section -->
+<section class="py-[120px] px-container-padding-mobile md:px-container-padding-desktop">
+<div class="glass-card rounded-3xl overflow-hidden relative border-white/20 backdrop-blur-xl">
+<div class="absolute inset-0 -z-10 opacity-30">
+<div class="w-full h-full bg-gradient-to-br from-primary-container via-transparent to-tertiary-container"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2">
+<div class="p-stack-lg md:p-[80px] space-y-stack-md">
+<h2 class="font-headline-xl text-headline-xl text-on-surface">Join the Evolution</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Get early access to our design system and SDK. Be the first to build the glass future.</p>
+<form class="space-y-stack-md max-w-md pt-8">
+<div class="relative">
+<input class="w-full bg-black/20 border border-white/20 rounded-xl py-4 px-6 text-on-surface placeholder:text-on-surface/30 focus:outline-none focus:border-primary transition-colors" placeholder="Enter your email" type="email"/>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container py-4 rounded-xl font-bold text-lg active:scale-95 transition-transform glow-button" type="submit">
+                                Request Access
+                            </button>
+</form>
+</div>
+<div class="hidden md:block relative h-full min-h-[400px]">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A high-detail close-up of a futuristic glass user interface panel with floating digital icons and glowing data streams. The glass surface shows subtle edge highlights and soft reflections of a neon-lit cyberpunk city in the background. The color palette is dominated by electric violets, deep indigos, and soft pink glow. Professional photography with shallow depth of field."></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto bg-surface-container-lowest/80 backdrop-blur-md border-t border-white/5 flex flex-col md:flex-row justify-between items-center px-container-padding-desktop py-stack-lg gap-base">
+<div class="flex flex-col gap-2">
+<div class="font-headline-md text-headline-md font-bold text-on-surface">GLASSTECH</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant opacity-80">© 2024 GLASSTECH Industries. All rights reserved.</p>
+</div>
+<div class="flex gap-stack-lg items-center">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Cookie Settings</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+</footer>
+<script>
+        // Micro-interaction for glass cards following the mouse subtly
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = (y - centerY) / 25;
+                const rotateY = (centerX - x) / 25;
+                
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.01)`;
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1)`;
+            });
+        });
+    </script>
+</body></html>
